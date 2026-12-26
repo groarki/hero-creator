@@ -33,7 +33,31 @@
           "imageWidth": 76
         }
       ],
-      "expo-audio",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Aplikacja używa kamery, aby zrobić zdjęcie Twojego bohatera.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Aplikacja używa galerii, aby wybrać zdjęcie Twojego bohatera.",
+          "cameraPermission": "Aplikacja używa kamery, aby zrobić zdjęcie Twojego bohatera.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
       [
         "expo-font",
         {
